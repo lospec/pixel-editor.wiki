@@ -17,7 +17,7 @@ The app has been refactored. Previously, each script implemented a function, but
 The code isn't extremly big but still not that autoexplicative. Most of the code is commented, some aren't (and if you don't understand something we encourage you to open an issue), so here's a list of pages that should help you understand how the editor works.
 After giving it a read, we suggest that you start by working on an existing issue (it can be anything you feel comfortable with, really). If you'd like to contribute by implementing a new feature, we ask you to kindly open an issue to discuss first.
 
-* [Structure](General structure)
+* [General structure](structure)
 * [Events](Events)
 * [Input](Input)
 * [File](File)
